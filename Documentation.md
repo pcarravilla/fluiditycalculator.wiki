@@ -3,7 +3,8 @@ It accompanies this protocol paper where we describe how to quantify membrane fl
 
 Fluidity Calculator calculates the GP parameter of each pixel based on the following equation:
 
-GP = (Ch1 - Ch2) / (Ch1 + Ch2)
+$$\text{GP} = \frac{\text{Ch1} - \text{Ch2}}{\text{Ch1} + \text{Ch2}}$$
+
 
 Here is an explanation of what each parameter in the GUI does:
 
