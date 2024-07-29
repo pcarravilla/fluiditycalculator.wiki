@@ -1,6 +1,9 @@
 _Note:_
-_We regularly release new version to fix known bugs._
-_If you are experiencing errors, make sure you are using the latest version._
+
+_We regularly release new versions to fix known bugs._
+
+_If you are experiencing errors, make sure to **update to the latest version** by downloading and installing Fluidity Calculator again._
+
 _If this doesn't solve your problem, please reach out! We will be happy to help._
 
 
