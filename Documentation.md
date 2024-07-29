@@ -1,4 +1,4 @@
-_Note:_
+## Regarding bugs and errors
 
 _We regularly release new versions to fix known bugs._
 
@@ -6,6 +6,9 @@ _If you are experiencing errors, make sure to **update to the latest version** b
 
 _If this doesn't solve your problem, please reach out! We will be happy to help._
 
+
+
+## Fluidity Calculator
 
 Fluidity Calculator is an ImageJ macro tool that works in Fiji.
 It accompanies this protocol paper where we describe how to quantify membrane fluidity using fluorescence microscopy and membrane probes.
